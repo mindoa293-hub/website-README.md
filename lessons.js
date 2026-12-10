@@ -1,4 +1,4 @@
-/* LET Review Hub consolidated lesson library. Drafts remain clearly labeled pending source/TOS audit. */
+/* Expanded LET Review Hub lesson library. Drafts require official competency/source audit. */
 window.LESSONS = [
   {
     "id": "eng-parts-of-speech",
@@ -7,7 +7,7 @@ window.LESSONS = [
     "title": "Parts of Speech: Function, Form, and Context",
     "level": "Foundation",
     "minutes": 35,
-    "status": "Content draft — source audit pending",
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Identify the eight traditional parts of speech by their function in a sentence.",
       "Distinguish a word’s part of speech from its form or ending.",
@@ -126,6 +126,13 @@ window.LESSONS = [
           "Step 4: Check for an object, complement, or clause.",
           "Step 5: Explain why the nearest distractor is wrong."
         ]
+      },
+      {
+        "h": "6. A reliable method for identifying a word function",
+        "p": [
+          "First, read the complete sentence. Second, locate the word being tested. Third, ask what job it performs: does it name something, show an action or state, describe a noun, modify an action or description, show a relationship, connect ideas, or express emotion? Finally, test the word in context.",
+          "Do not classify a word only by its ending. For example, words ending in -ly are often adverbs, but friendly is commonly an adjective. A word may also change its function from one sentence to another."
+        ]
       }
     ],
     "traps": [
@@ -229,7 +236,7 @@ window.LESSONS = [
     "title": "Assessment for, as, and of Learning",
     "level": "Foundation",
     "minutes": 30,
-    "status": "Content draft — source audit pending",
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Differentiate assessment for, as, and of learning.",
       "Distinguish diagnostic, formative, and summative purposes.",
@@ -303,6 +310,13 @@ window.LESSONS = [
         "p": [
           "Useful feedback is timely, specific, understandable, and connected to success criteria. It tells the learner what is working, what needs improvement, and what next action to take.",
           "“Good job” may encourage, but it gives little guidance. “Your procedure is in the correct sequence; next, explain why raw and ready-to-eat foods need separate equipment” identifies a strength and a next step."
+        ]
+      },
+      {
+        "h": "6. Choosing the right assessment in a classroom situation",
+        "p": [
+          "Ask when the evidence is collected and what the teacher will do with it. During instruction, a quick check used to adjust teaching is formative. A learner’s reflection and monitoring of their own progress is assessment as learning. A final test used to judge achievement after instruction is summative.",
+          "The same tool can serve different purposes. A quiz is not automatically summative: if the teacher uses its results to reteach a misconception during the unit, it serves a formative purpose."
         ]
       }
     ],
@@ -390,7 +404,7 @@ window.LESSONS = [
     "title": "Piaget’s Theory of Cognitive Development",
     "level": "Foundation",
     "minutes": 35,
-    "status": "Content draft — source audit pending",
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Name the four stages of Piaget’s cognitive development theory.",
       "Recognize major cognitive abilities and limits associated with each stage.",
@@ -452,6 +466,13 @@ window.LESSONS = [
         "p": [
           "For young children, provide sensory exploration, object manipulation, play, pictures, and concrete demonstrations. For learners developing concrete operations, use real objects, diagrams, classification tasks, and hands-on problem solving. For learners capable of formal reasoning, introduce hypotheses, debates, algebraic relationships, and “what if” problems.",
           "Do not use stage labels to underestimate learners. Provide scaffolds and opportunities to reason; a learner may handle some abstract ideas with support even when concrete examples remain helpful."
+        ]
+      },
+      {
+        "h": "5. Applying Piaget without oversimplifying",
+        "p": [
+          "Use the stages as a broad developmental theory, not a rigid label for every learner. Children develop at different rates, and experience, culture, instruction, and task familiarity matter. A learner may perform differently across tasks.",
+          "For classroom questions, identify the kind of thinking required. If a child needs to manipulate real objects to understand conservation, concrete operational thinking is likely being tested. If a learner reasons about hypothetical possibilities, formal operational thinking may be involved."
         ]
       }
     ],
@@ -539,7 +560,7 @@ window.LESSONS = [
     "title": "Food Safety: Hygiene and Cross-Contamination",
     "level": "Foundation",
     "minutes": 40,
-    "status": "Content draft — technical standards audit pending",
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Explain how food contamination occurs and spreads.",
       "Distinguish cleaning, sanitizing, and preventing cross-contamination.",
@@ -585,6 +606,13 @@ window.LESSONS = [
         "bullets": [
           "Critical control points are steps where control can be applied and is essential to prevent, eliminate, or reduce a significant food-safety hazard to an acceptable level.",
           "Exact time-temperature limits depend on the food, process, and applicable Philippine rules; check current FDA/DOH/LGU requirements and approved food-service procedures."
+        ]
+      },
+      {
+        "h": "6. Practical food-safety routine",
+        "p": [
+          "Separate raw meat, poultry, seafood, and eggs from ready-to-eat food. Use separate boards and utensils when possible. Wash hands with soap and safe running water before food preparation and after handling raw foods, waste, or contaminated surfaces. Clean surfaces first, then sanitize with an appropriate food-contact sanitizer according to its label.",
+          "Keep food at safe temperatures and avoid leaving perishable food at room temperature for long periods. Use a food thermometer where appropriate; appearance or smell alone cannot confirm that food is safe. Follow current local food-safety guidance for exact temperature limits and holding times."
         ]
       }
     ],
@@ -668,11 +696,11 @@ window.LESSONS = [
   {
     "id": "gened-english-01",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Purposive Communication",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Identify the purpose: inform, persuade, entertain, or build relationships.",
       "Adapt language to audience, context, and purpose.",
@@ -680,24 +708,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Communication is purposeful: the speaker chooses words, tone, and channel based on the audience, goal, and situation."
+          "Communication is purposeful: the speaker chooses words, tone, and channel based on the audience, goal, and situation.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Before communicating, identify the purpose, audience, context, and channel. A message intended to inform should prioritize accurate, organized information. A persuasive message should present a claim and support. A relationship-building message should consider tone and respect.",
+          "Audience-centered communication does not mean hiding facts or simply telling people what they want to hear. It means selecting clear language, useful examples, and an appropriate channel so the intended audience can understand the message."
+        ],
+        "bullets": [
+          "Identify the purpose: inform, persuade, entertain, or build relationships.",
+          "Adapt language to audience, context, and purpose.",
+          "Choose an appropriate communication channel."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "A barangay health worker gives clear step-by-step instructions about dengue prevention. The purpose is to inform and guide.",
           "A student asks classmates to join a clean-up drive. The purpose is to persuade and motivate.",
-          "A formal letter to a school principal needs a respectful tone and organized details."
+          "A formal letter to a school principal needs a respectful tone and organized details.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Do not assume every message has only one purpose. A message may inform and persuade at the same time.",
-          "Audience awareness means adjusting the message, not changing facts to please the audience."
+          "Audience awareness means adjusting the message, not changing facts to please the audience.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -717,10 +771,10 @@ window.LESSONS = [
         "a": 1,
         "why": "Clear wording and relevant examples help the parents understand.",
         "wrong": [
-          "Technical language may confuse the audience.",
-          "Clear wording and relevant examples help the parents understand.",
-          "Fast reading does not ensure understanding.",
-          "Humor may distract from an important explanation."
+          "A. Technical language may confuse the audience.",
+          "B. Clear wording and relevant examples help the parents understand.",
+          "C. Fast reading does not ensure understanding.",
+          "D. Humor may distract from an important explanation."
         ]
       }
     ]
@@ -728,11 +782,11 @@ window.LESSONS = [
   {
     "id": "gened-english-02",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Communication Process, Models, Barriers, and Contexts",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Explain the basic elements of communication.",
       "Distinguish feedback from noise.",
@@ -740,25 +794,51 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Communication involves a sender, message, channel, receiver, feedback, and possible noise. Meaning is negotiated in a context."
+          "Communication involves a sender, message, channel, receiver, feedback, and possible noise. Meaning is negotiated in a context.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "A useful way to analyze a communication situation is to identify who sends the message, what is being communicated, which channel is used, who receives it, what response follows, and what interference may affect understanding.",
+          "Feedback closes or adjusts the communication loop. It can be spoken, written, or nonverbal. A receiver's question, summary, or action may show whether the message was understood."
+        ],
+        "bullets": [
+          "Explain the basic elements of communication.",
+          "Distinguish feedback from noise.",
+          "Recognize physical, psychological, semantic, and cultural barriers."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "A loud electric fan makes a learner miss part of a lecture: physical noise.",
           "A learner is too worried to listen carefully: psychological barrier.",
           "A word has different meanings to two people: semantic barrier.",
-          "The listener asks a question and the speaker clarifies: feedback."
+          "The listener asks a question and the speaker clarifies: feedback.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Noise is not limited to sound; anything that interferes with meaning can be noise.",
-          "Communication is not complete just because a message was sent; understanding and feedback matter."
+          "Communication is not complete just because a message was sent; understanding and feedback matter.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -778,10 +858,10 @@ window.LESSONS = [
         "a": 1,
         "why": "Audio interruption is a physical/technical interference.",
         "wrong": [
-          "Semantic barriers involve word meanings.",
-          "Audio interruption is a physical/technical interference.",
-          "Psychological barriers come from thoughts or emotions.",
-          "Cultural barriers arise from differences in cultural expectations or practices."
+          "A. Semantic barriers involve word meanings.",
+          "B. Audio interruption is a physical/technical interference.",
+          "C. Psychological barriers come from thoughts or emotions.",
+          "D. Cultural barriers arise from differences in cultural expectations or practices."
         ]
       }
     ]
@@ -789,11 +869,11 @@ window.LESSONS = [
   {
     "id": "gened-english-03",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Verbal and Nonverbal Communication",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Differentiate verbal and nonverbal messages.",
       "Interpret nonverbal cues cautiously and in context.",
@@ -801,24 +881,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Verbal communication uses spoken or written words. Nonverbal communication includes facial expressions, gestures, posture, eye contact, space, and vocal qualities."
+          "Verbal communication uses spoken or written words. Nonverbal communication includes facial expressions, gestures, posture, eye contact, space, and vocal qualities.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Verbal communication uses words, whether spoken or written. Nonverbal communication includes facial expression, gesture, posture, eye contact, physical distance, appearance, silence, and vocal qualities such as pitch, pace, and volume.",
+          "Interpret nonverbal cues as clues, not absolute proof. A learner who avoids eye contact may be shy, concentrating, following a cultural norm, or feeling uncomfortable. Ask respectfully instead of assuming."
+        ],
+        "bullets": [
+          "Differentiate verbal and nonverbal messages.",
+          "Interpret nonverbal cues cautiously and in context.",
+          "Explain how verbal and nonverbal messages can reinforce or contradict each other."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "A teacher says “I’m listening” while facing the learner and nodding: words and cues reinforce each other.",
           "A speaker says “I am happy” with a tense voice and frown: cues may contradict the words.",
-          "A pause can communicate hesitation, emphasis, or respect depending on context."
+          "A pause can communicate hesitation, emphasis, or respect depending on context.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "One gesture does not have a universal meaning across all cultures.",
-          "Do not treat body language as proof of a person's thoughts; interpret it with context."
+          "Do not treat body language as proof of a person's thoughts; interpret it with context.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -838,10 +944,10 @@ window.LESSONS = [
         "a": 2,
         "why": "A respectful check for understanding gathers clearer evidence.",
         "wrong": [
-          "Words alone may not show full understanding.",
-          "Criticism can discourage participation.",
-          "A respectful check for understanding gathers clearer evidence.",
-          "Nonverbal cues are useful signals, though not conclusive proof."
+          "A. Words alone may not show full understanding.",
+          "B. Criticism can discourage participation.",
+          "C. A respectful check for understanding gathers clearer evidence.",
+          "D. Nonverbal cues are useful signals, though not conclusive proof."
         ]
       }
     ]
@@ -849,11 +955,11 @@ window.LESSONS = [
   {
     "id": "gened-english-04",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Listening and Speaking",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Distinguish hearing from active listening.",
       "Use clarification, paraphrasing, and appropriate feedback.",
@@ -861,24 +967,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Effective listening is active: attend, interpret, evaluate, and respond. Effective speaking is clear, organized, audience-aware, and respectful."
+          "Effective listening is active: attend, interpret, evaluate, and respond. Effective speaking is clear, organized, audience-aware, and respectful.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Active listening involves paying attention, interpreting the message, checking meaning, evaluating information, and responding appropriately. Hearing is the physical reception of sound; listening requires mental engagement.",
+          "A helpful listening sequence is: face the speaker when appropriate, avoid interrupting, identify the main point, ask a clarifying question, paraphrase important information, and respond to the actual message."
+        ],
+        "bullets": [
+          "Distinguish hearing from active listening.",
+          "Use clarification, paraphrasing, and appropriate feedback.",
+          "Organize oral messages with a clear opening, main points, and conclusion."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "Paraphrasing: “So you mean the deadline is Friday, correct?”",
           "Clarifying: “Could you explain what you mean by the second requirement?”",
-          "A short presentation can use an introduction, two or three main points, and a closing."
+          "A short presentation can use an introduction, two or three main points, and a closing.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Interrupting to prepare your own reply is not active listening.",
-          "Good speaking is not simply speaking loudly; clarity and organization matter."
+          "Good speaking is not simply speaking loudly; clarity and organization matter.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -898,10 +1030,10 @@ window.LESSONS = [
         "a": 1,
         "why": "Paraphrasing checks understanding before responding.",
         "wrong": [
-          "Interrupting prevents the speaker from completing the idea.",
-          "Paraphrasing checks understanding before responding.",
-          "Distracted behavior signals poor attention.",
-          "Changing the topic avoids engagement."
+          "A. Interrupting prevents the speaker from completing the idea.",
+          "B. Paraphrasing checks understanding before responding.",
+          "C. Distracted behavior signals poor attention.",
+          "D. Changing the topic avoids engagement."
         ]
       }
     ]
@@ -909,11 +1041,11 @@ window.LESSONS = [
   {
     "id": "gened-english-05",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Reading Comprehension and Critical Reading",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Identify main idea, supporting details, inference, and tone.",
       "Distinguish fact, opinion, and inference.",
@@ -921,24 +1053,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Reading comprehension means constructing meaning from a text. Critical reading checks claims, evidence, purpose, assumptions, and reliability."
+          "Reading comprehension means constructing meaning from a text. Critical reading checks claims, evidence, purpose, assumptions, and reliability.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Main idea is the central point the text develops. Supporting details explain, prove, illustrate, or qualify that point. An inference is a conclusion supported by clues in the text plus reasonable background knowledge; it is not a guess without evidence.",
+          "Critical reading asks who created the text, for whom, for what purpose, what evidence is offered, what assumptions appear, and whether alternative explanations are possible."
+        ],
+        "bullets": [
+          "Identify main idea, supporting details, inference, and tone.",
+          "Distinguish fact, opinion, and inference.",
+          "Evaluate evidence and possible bias."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "Main idea: the central point supported by the whole passage.",
           "Inference: a conclusion based on clues plus prior knowledge.",
-          "A claim supported by verifiable records is stronger than one supported only by an anonymous post."
+          "A claim supported by verifiable records is stronger than one supported only by an anonymous post.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "A topic is not the same as a main idea; the main idea says something about the topic.",
-          "An inference must be supported by textual clues, not imagination."
+          "An inference must be supported by textual clues, not imagination.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -958,10 +1116,10 @@ window.LESSONS = [
         "a": 2,
         "why": "Verification from an authoritative source is appropriate.",
         "wrong": [
-          "Sharing without checking can spread misinformation.",
-          "Popularity does not prove accuracy.",
-          "Verification from an authoritative source is appropriate.",
-          "Critical reading requires checking, not automatic rejection."
+          "A. Sharing without checking can spread misinformation.",
+          "B. Popularity does not prove accuracy.",
+          "C. Verification from an authoritative source is appropriate.",
+          "D. Critical reading requires checking, not automatic rejection."
         ]
       }
     ]
@@ -969,11 +1127,11 @@ window.LESSONS = [
   {
     "id": "gened-english-06",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Vocabulary in Context and Word Formation",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Use definition, example, contrast, and inference clues.",
       "Recognize common prefixes, roots, and suffixes.",
@@ -981,24 +1139,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Readers use context clues and word parts to understand unfamiliar vocabulary. A word's meaning can change with context."
+          "Readers use context clues and word parts to understand unfamiliar vocabulary. A word's meaning can change with context.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Use context clues before reaching for a dictionary. A definition clue explains a word; an example clue gives instances; a contrast clue signals an opposite; a synonym clue gives a similar meaning; and an inference clue requires combining several details.",
+          "Word formation can involve prefixes, suffixes, and roots. A prefix changes meaning at the beginning of a word; a suffix often changes meaning or grammatical role at the end; a root carries the central meaning. Check how the word functions in its sentence."
+        ],
+        "bullets": [
+          "Use definition, example, contrast, and inference clues.",
+          "Recognize common prefixes, roots, and suffixes.",
+          "Use a dictionary appropriately to confirm meaning."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "In “Unlike his timid brother, Marco was bold,” the contrast suggests timid means shy or fearful.",
           "Un- often signals negation; re- often signals again; -ful often means full of.",
-          "The meaning of a word should be checked in its sentence, not guessed from spelling alone."
+          "The meaning of a word should be checked in its sentence, not guessed from spelling alone.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "A familiar-looking word part may have more than one meaning.",
-          "Context clues suggest meaning; a reliable dictionary can confirm it."
+          "Context clues suggest meaning; a reliable dictionary can confirm it.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1018,10 +1202,10 @@ window.LESSONS = [
         "a": 1,
         "why": "The second clause explains the result, so successful is correct.",
         "wrong": [
-          "Price is not indicated.",
-          "The second clause explains the result, so successful is correct.",
-          "Availability is unrelated.",
-          "The sentence describes a beneficial result, not danger."
+          "A. Price is not indicated.",
+          "B. The second clause explains the result, so successful is correct.",
+          "C. Availability is unrelated.",
+          "D. The sentence describes a beneficial result, not danger."
         ]
       }
     ]
@@ -1029,11 +1213,11 @@ window.LESSONS = [
   {
     "id": "gened-english-07",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Grammar: Parts of Speech and Word Functions",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Identify the major parts of speech in context.",
       "Distinguish adjectives from adverbs.",
@@ -1041,24 +1225,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "A word's part of speech depends on how it functions in a sentence. Nouns name, verbs express action or state, and modifiers add details."
+          "A word's part of speech depends on how it functions in a sentence. Nouns name, verbs express action or state, and modifiers add details.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "In an exam situation, identify the key concept in the stem, connect it to the facts provided, and eliminate choices that do not address the actual problem.",
+          "A strong answer is supported by the details in the situation. Avoid choosing an option only because it contains a familiar term; check whether it fits the purpose and context."
+        ],
+        "bullets": [
+          "Identify the major parts of speech in context.",
+          "Distinguish adjectives from adverbs.",
+          "Recognize that one word may perform different functions in different sentences."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "“A careful driver” — careful is an adjective modifying driver.",
           "“Drives carefully” — carefully is an adverb modifying drives.",
-          "“They went outside” — outside is an adverb; “outside the gate” — outside is a preposition."
+          "“They went outside” — outside is an adverb; “outside the gate” — outside is a preposition.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Do not classify a word by its ending alone; inspect what it modifies or connects.",
-          "Linking verbs can connect the subject to an adjective: “The soup tastes good.”"
+          "Linking verbs can connect the subject to an adjective: “The soup tastes good.”",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1078,10 +1288,10 @@ window.LESSONS = [
         "a": 2,
         "why": "It modifies the verb arranged by explaining how.",
         "wrong": [
-          "It does not name a person, place, thing, or idea.",
-          "It does not modify a noun.",
-          "It modifies the verb arranged by explaining how.",
-          "It does not show a relationship between a noun and another word."
+          "A. It does not name a person, place, thing, or idea.",
+          "B. It does not modify a noun.",
+          "C. It modifies the verb arranged by explaining how.",
+          "D. It does not show a relationship between a noun and another word."
         ]
       }
     ]
@@ -1089,11 +1299,11 @@ window.LESSONS = [
   {
     "id": "gened-english-08",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Sentence Structure, Clauses, and Phrases",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Identify simple, compound, and complex sentences.",
       "Distinguish phrases from clauses.",
@@ -1101,22 +1311,48 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "A clause has a subject and a verb. An independent clause expresses a complete thought; a dependent clause cannot stand alone."
+          "A clause has a subject and a verb. An independent clause expresses a complete thought; a dependent clause cannot stand alone.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
         "p": [
-          "Simple: “The class reviewed.” Compound: “The class reviewed, and the teacher checked answers.” Complex: “Because the class reviewed, the quiz was easier.”"
+          "A clause contains a subject and a verb. An independent clause expresses a complete thought and can stand alone. A dependent clause has a subject and verb but depends on another clause to complete its meaning.",
+          "A phrase is a group of related words that does not contain a complete subject–verb relationship. Common phrase types include noun, verb, prepositional, gerund, infinitive, and participial phrases."
+        ],
+        "bullets": [
+          "Identify simple, compound, and complex sentences.",
+          "Distinguish phrases from clauses.",
+          "Avoid fragments and run-on sentences."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "3. Examples and practical application",
+        "p": [
+          "Simple: “The class reviewed.” Compound: “The class reviewed, and the teacher checked answers.” Complex: “Because the class reviewed, the quiz was easier.”",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
+        ]
+      },
+      {
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "A long sentence is not automatically a run-on; check whether independent clauses are joined correctly.",
-          "A dependent clause alone is usually a fragment."
+          "A dependent clause alone is usually a fragment.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1136,10 +1372,10 @@ window.LESSONS = [
         "a": 2,
         "why": "A dependent clause beginning with when plus an independent clause: complex sentence.",
         "wrong": [
-          "One independent clause: simple sentence.",
-          "Two independent clauses joined by and: compound sentence.",
-          "A dependent clause beginning with when plus an independent clause: complex sentence.",
-          "This is a phrase, not a complete sentence."
+          "A. One independent clause: simple sentence.",
+          "B. Two independent clauses joined by and: compound sentence.",
+          "C. A dependent clause beginning with when plus an independent clause: complex sentence.",
+          "D. This is a phrase, not a complete sentence."
         ]
       }
     ]
@@ -1147,11 +1383,11 @@ window.LESSONS = [
   {
     "id": "gened-english-09",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Subject-Verb Agreement",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Apply agreement rules with singular and plural subjects.",
       "Handle indefinite pronouns and compound subjects.",
@@ -1159,24 +1395,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "The verb must agree with its subject in number and person. Find the true subject, not a nearby noun."
+          "The verb must agree with its subject in number and person. Find the true subject, not a nearby noun.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Find the true subject before choosing the verb. Words inside prepositional phrases usually do not change the number of the subject: 'The box of books is heavy' because the subject is box, not books.",
+          "With indefinite pronouns, some are usually singular (each, everyone, somebody), some are plural (both, few, many), and some depend on the noun or meaning (all, some, most, none). Collective nouns depend on whether the group is treated as one unit or as individuals, following the variety of English being used."
+        ],
+        "bullets": [
+          "Apply agreement rules with singular and plural subjects.",
+          "Handle indefinite pronouns and compound subjects.",
+          "Avoid being misled by intervening phrases."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "“The list of activities is posted.” Subject is list, not activities.",
           "“Each of the learners has a copy.” Each is singular.",
-          "“The teacher and the adviser are present.” Compound subject joined by and is usually plural."
+          "“The teacher and the adviser are present.” Compound subject joined by and is usually plural.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "A prepositional phrase between subject and verb does not change the subject's number.",
-          "Collective nouns may vary by meaning and usage; follow standard context and style."
+          "Collective nouns may vary by meaning and usage; follow standard context and style.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1196,10 +1458,10 @@ window.LESSONS = [
         "a": 1,
         "why": "Box is singular, so is agrees.",
         "wrong": [
-          "Books is inside a phrase; it is not the main subject.",
-          "Box is singular, so is agrees.",
-          "Were is plural past form and does not fit the singular subject and present context.",
-          "Have does not agree with the singular subject."
+          "A. Books is inside a phrase; it is not the main subject.",
+          "B. Box is singular, so is agrees.",
+          "C. Were is plural past form and does not fit the singular subject and present context.",
+          "D. Have does not agree with the singular subject."
         ]
       }
     ]
@@ -1207,11 +1469,11 @@ window.LESSONS = [
   {
     "id": "gened-english-10",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Verb Tense, Voice, and Modals",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Use consistent verb tenses.",
       "Distinguish active and passive voice.",
@@ -1219,24 +1481,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Verb forms show time, aspect, and voice. Modals express ability, possibility, permission, advice, or obligation."
+          "Verb forms show time, aspect, and voice. Modals express ability, possibility, permission, advice, or obligation.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Tense locates an action in time; aspect shows whether it is simple, ongoing, completed, or continuing up to a point. Keep time relationships consistent unless the meaning requires a shift.",
+          "Active voice emphasizes the doer: 'The teacher checked the papers.' Passive voice emphasizes the receiver or result: 'The papers were checked.' Passive voice is useful when the doer is unknown or less important, but too much passive voice can make writing unclear."
+        ],
+        "bullets": [
+          "Use consistent verb tenses.",
+          "Distinguish active and passive voice.",
+          "Choose modals according to meaning and strength."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "Active: “The committee approved the plan.” Passive: “The plan was approved by the committee.”",
           "Could may express possibility or polite request; must expresses strong obligation or logical certainty.",
-          "Present perfect connects past action to the present: “She has completed the task.”"
+          "Present perfect connects past action to the present: “She has completed the task.”",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Passive voice is not always wrong; use it when the receiver or result is the focus.",
-          "Do not shift tense without a reason."
+          "Do not shift tense without a reason.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1256,10 +1544,10 @@ window.LESSONS = [
         "a": 1,
         "why": "The subject receives the action; was cleaned is passive.",
         "wrong": [
-          "The subject performs the action.",
-          "The subject receives the action; was cleaned is passive.",
-          "The subject performs an ongoing action.",
-          "The subject performs a future action."
+          "A. The subject performs the action.",
+          "B. The subject receives the action; was cleaned is passive.",
+          "C. The subject performs an ongoing action.",
+          "D. The subject performs a future action."
         ]
       }
     ]
@@ -1267,11 +1555,11 @@ window.LESSONS = [
   {
     "id": "gened-english-11",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Pronouns and Reference",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Use pronouns with clear antecedents.",
       "Recognize personal, possessive, reflexive, relative, and demonstrative pronouns.",
@@ -1279,24 +1567,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Pronouns replace nouns or noun phrases. Clear pronoun reference helps readers know exactly who or what is meant."
+          "Pronouns replace nouns or noun phrases. Clear pronoun reference helps readers know exactly who or what is meant.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "A pronoun should have a clear antecedent—the noun or noun phrase it refers to—and should agree with it in number and, where relevant, person. If two nouns could be the antecedent, rewrite the sentence to remove ambiguity.",
+          "Pronoun case depends on grammatical role: subject forms (I, he, she, we, they), object forms (me, him, her, us, them), and possessive forms (my/mine, his, her/hers, our/ours, their/theirs). After a linking verb, a pronoun may be a subject complement in formal grammar."
+        ],
+        "bullets": [
+          "Use pronouns with clear antecedents.",
+          "Recognize personal, possessive, reflexive, relative, and demonstrative pronouns.",
+          "Avoid ambiguous reference and agreement errors."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "“Mia gave Ana her notebook” is ambiguous because her may refer to Mia or Ana.",
           "“The learners prepared themselves” uses a reflexive pronoun correctly when subject and object refer to the same group.",
-          "Who generally refers to people; which often refers to things; that can refer to people or things in restrictive clauses."
+          "Who generally refers to people; which often refers to things; that can refer to people or things in restrictive clauses.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "A pronoun must have a clear antecedent.",
-          "Do not use a reflexive pronoun simply to sound formal: “Please contact me,” not “Please contact myself.”"
+          "Do not use a reflexive pronoun simply to sound formal: “Please contact me,” not “Please contact myself.”",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1316,10 +1630,10 @@ window.LESSONS = [
         "a": 2,
         "why": "The pronoun she clearly refers to Liza in the sentence structure.",
         "wrong": [
-          "She could refer to Liza or May.",
-          "They and it have unclear references.",
-          "The pronoun she clearly refers to Liza in the sentence structure.",
-          "They and it lack clear antecedents."
+          "A. She could refer to Liza or May.",
+          "B. They and it have unclear references.",
+          "C. The pronoun she clearly refers to Liza in the sentence structure.",
+          "D. They and it lack clear antecedents."
         ]
       }
     ]
@@ -1327,11 +1641,11 @@ window.LESSONS = [
   {
     "id": "gened-english-12",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Modifiers and Parallel Structure",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Place modifiers close to the words they describe.",
       "Recognize dangling and misplaced modifiers.",
@@ -1339,23 +1653,49 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Modifiers describe or limit words. Parallel structure uses the same grammatical pattern for ideas of equal importance."
+          "Modifiers describe or limit words. Parallel structure uses the same grammatical pattern for ideas of equal importance.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "A modifier should be placed close to the word it describes. A misplaced modifier may make the sentence confusing; a dangling modifier has no clear word to describe.",
+          "Parallel structure means using the same grammatical pattern for items in a series or paired ideas. For example, 'planning, teaching, and assessing' is parallel because all three items use -ing forms."
+        ],
+        "bullets": [
+          "Place modifiers close to the words they describe.",
+          "Recognize dangling and misplaced modifiers.",
+          "Use parallel forms in lists and comparisons."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "Misplaced: “She almost drove her children to school every day” may mean she nearly did it; place almost carefully.",
-          "Parallel: “The course teaches planning, organizing, and evaluating.”"
+          "Parallel: “The course teaches planning, organizing, and evaluating.”",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "A dangling modifier has no clear word to describe.",
-          "Items in a list should follow the same grammatical pattern."
+          "Items in a list should follow the same grammatical pattern.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1375,10 +1715,10 @@ window.LESSONS = [
         "a": 1,
         "why": "All three items are gerunds and parallel.",
         "wrong": [
-          "The list mixes nouns/gerunds and a clause.",
-          "All three items are gerunds and parallel.",
-          "The forms are inconsistent.",
-          "The final item does not match the noun/gerund pattern."
+          "A. The list mixes nouns/gerunds and a clause.",
+          "B. All three items are gerunds and parallel.",
+          "C. The forms are inconsistent.",
+          "D. The final item does not match the noun/gerund pattern."
         ]
       }
     ]
@@ -1386,11 +1726,11 @@ window.LESSONS = [
   {
     "id": "gened-english-13",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Punctuation, Capitalization, and Mechanics",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Use commas, semicolons, colons, apostrophes, and quotation marks correctly.",
       "Apply capitalization rules.",
@@ -1398,24 +1738,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Punctuation marks relationships between ideas. Capitalization follows standard conventions for sentence beginnings, names, titles, and proper nouns."
+          "Punctuation marks relationships between ideas. Capitalization follows standard conventions for sentence beginnings, names, titles, and proper nouns.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Punctuation shows boundaries and relationships between ideas. A comma can separate items, introductory elements, or clauses joined by a coordinating conjunction. A semicolon can connect closely related independent clauses. A colon commonly introduces an explanation, list, or example after a complete clause.",
+          "Avoid comma splices: two independent clauses should not be joined by a comma alone. Use a period, semicolon, or comma plus a coordinating conjunction. Apostrophes show possession or omitted letters, not ordinary plural forms."
+        ],
+        "bullets": [
+          "Use commas, semicolons, colons, apostrophes, and quotation marks correctly.",
+          "Apply capitalization rules.",
+          "Edit common spelling and mechanics errors."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "Use a semicolon to join closely related independent clauses: “The lesson ended; the quiz began.”",
           "Use a colon after a complete clause to introduce a list.",
-          "Apostrophes show possession or contractions, not ordinary plurals."
+          "Apostrophes show possession or contractions, not ordinary plurals.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Do not join two independent clauses with only a comma; this creates a comma splice.",
-          "Use a comma after an introductory phrase when needed for clarity."
+          "Use a comma after an introductory phrase when needed for clarity.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1435,10 +1801,10 @@ window.LESSONS = [
         "a": 1,
         "why": "The list is correctly introduced without an unnecessary colon.",
         "wrong": [
-          "A colon should not separate a verb from its direct objects in this construction.",
-          "The list is correctly introduced without an unnecessary colon.",
-          "The comma after subject is incorrect and list punctuation is unclear.",
-          "The list punctuation is inconsistent."
+          "A. A colon should not separate a verb from its direct objects in this construction.",
+          "B. The list is correctly introduced without an unnecessary colon.",
+          "C. The comma after subject is incorrect and list punctuation is unclear.",
+          "D. The list punctuation is inconsistent."
         ]
       }
     ]
@@ -1446,11 +1812,11 @@ window.LESSONS = [
   {
     "id": "gened-english-14",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Paragraph Development and Organization",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Identify topic sentences, supporting details, and concluding sentences.",
       "Use unity, coherence, and cohesion.",
@@ -1458,24 +1824,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "A strong paragraph develops one controlling idea with relevant support and a logical order."
+          "A strong paragraph develops one controlling idea with relevant support and a logical order.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "A focused paragraph usually develops one controlling idea. A topic sentence states or signals that idea; supporting sentences explain it with reasons, facts, examples, or details; a concluding sentence may reinforce the point or link to the next paragraph.",
+          "Unity means every sentence supports the controlling idea. Coherence means the ideas follow a sensible order. Cohesion means language devices—such as transitions, pronouns, and repeated key terms—make the relationships clear."
+        ],
+        "bullets": [
+          "Identify topic sentences, supporting details, and concluding sentences.",
+          "Use unity, coherence, and cohesion.",
+          "Choose transitions that show logical relationships."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "Unity: every sentence supports the paragraph's main point.",
           "Coherence: ideas follow a logical order.",
-          "Cohesion: transitions and reference words connect sentences."
+          "Cohesion: transitions and reference words connect sentences.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "A paragraph may have a clear topic sentence but still lack unity if details are unrelated.",
-          "Transitions should express the actual relationship, not simply decorate the paragraph."
+          "Transitions should express the actual relationship, not simply decorate the paragraph.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1495,10 +1887,10 @@ window.LESSONS = [
         "a": 3,
         "why": "This detail is unrelated to the controlling idea.",
         "wrong": [
-          "This supports water conservation.",
-          "This supports water conservation.",
-          "This supports water conservation.",
-          "This detail is unrelated to the controlling idea."
+          "A. This supports water conservation.",
+          "B. This supports water conservation.",
+          "C. This supports water conservation.",
+          "D. This detail is unrelated to the controlling idea."
         ]
       }
     ]
@@ -1506,11 +1898,11 @@ window.LESSONS = [
   {
     "id": "gened-english-15",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Writing for Academic and Professional Purposes",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Distinguish formal and informal register.",
       "Organize claims and supporting evidence.",
@@ -1518,24 +1910,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Academic and professional writing values clarity, accuracy, organization, evidence, appropriate tone, and ethical use of sources."
+          "Academic and professional writing values clarity, accuracy, organization, evidence, appropriate tone, and ethical use of sources.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Academic writing makes a clear claim and supports it with relevant evidence and reasoning. Professional writing is shaped by its purpose and reader: a memo may be brief and action-focused, while a report may need background, method, findings, and recommendations.",
+          "Paraphrasing means expressing a source's idea in genuinely new wording and sentence structure while preserving its meaning and citing the source. A summary condenses the main points. A quotation reproduces exact wording and uses quotation marks or the required block format plus a citation."
+        ],
+        "bullets": [
+          "Distinguish formal and informal register.",
+          "Organize claims and supporting evidence.",
+          "Use paraphrase, summary, and quotation ethically."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "A report uses precise language and evidence.",
           "A memo is concise and action-oriented.",
-          "A paraphrase restates a source's idea in new wording and structure and still requires citation."
+          "A paraphrase restates a source's idea in new wording and structure and still requires citation.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Changing only a few words is not proper paraphrasing.",
-          "Formal writing should be clear, not unnecessarily complicated."
+          "Formal writing should be clear, not unnecessarily complicated.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1555,10 +1973,10 @@ window.LESSONS = [
         "a": 1,
         "why": "The source is not properly acknowledged and the wording remains too close.",
         "wrong": [
-          "Conciseness is not the issue.",
-          "The source is not properly acknowledged and the wording remains too close.",
-          "Changing a few words does not remove the need to cite.",
-          "A summary condenses main ideas; this is not the issue described."
+          "A. Conciseness is not the issue.",
+          "B. The source is not properly acknowledged and the wording remains too close.",
+          "C. Changing a few words does not remove the need to cite.",
+          "D. A summary condenses main ideas; this is not the issue described."
         ]
       }
     ]
@@ -1566,11 +1984,11 @@ window.LESSONS = [
   {
     "id": "gened-english-16",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Research, Sources, and Information Literacy",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Evaluate authority, accuracy, currency, relevance, and purpose.",
       "Distinguish primary and secondary sources.",
@@ -1578,24 +1996,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Information literacy means locating, evaluating, using, and communicating information responsibly."
+          "Information literacy means locating, evaluating, using, and communicating information responsibly.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "A primary source provides direct or first-hand evidence for a question, such as an original interview, law, dataset, artifact, or historical letter. A secondary source interprets or analyzes primary sources. Whether a source is primary depends on the research question.",
+          "Evaluate sources by checking the author's expertise, evidence, publication process, date, relevance, purpose, and possible bias. A website address or attractive design alone does not prove reliability. Trace important claims to the original document when possible."
+        ],
+        "bullets": [
+          "Evaluate authority, accuracy, currency, relevance, and purpose.",
+          "Distinguish primary and secondary sources.",
+          "Use citations and avoid plagiarism."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "A researcher's original interview transcript is a primary source for that interview.",
           "A textbook explaining several studies is usually a secondary source.",
-          "Check author expertise, publication date, evidence, and possible conflicts of interest."
+          "Check author expertise, publication date, evidence, and possible conflicts of interest.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "A .gov or .edu address alone does not guarantee that every claim is accurate.",
-          "Search-result ranking and number of shares do not prove reliability."
+          "Search-result ranking and number of shares do not prove reliability.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1615,10 +2059,10 @@ window.LESSONS = [
         "a": 2,
         "why": "The issuing agency's official document is the primary authority.",
         "wrong": [
-          "Anonymous comments are not authoritative.",
-          "An old reviewer may be outdated.",
-          "The issuing agency's official document is the primary authority.",
-          "A meme is not a reliable official source."
+          "A. Anonymous comments are not authoritative.",
+          "B. An old reviewer may be outdated.",
+          "C. The issuing agency's official document is the primary authority.",
+          "D. A meme is not a reliable official source."
         ]
       }
     ]
@@ -1626,11 +2070,11 @@ window.LESSONS = [
   {
     "id": "gened-english-17",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Rhetorical Modes and Text Types",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Identify common rhetorical modes.",
       "Choose an appropriate structure for purpose and audience.",
@@ -1638,25 +2082,51 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Writers use different patterns to achieve different purposes: narration, description, exposition, and argumentation."
+          "Writers use different patterns to achieve different purposes: narration, description, exposition, and argumentation.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Narration presents events, often in sequence. Description emphasizes sensory or defining details. Exposition explains a topic, concept, or process. Argumentation advances a claim and supports it with reasons and evidence. A single text may combine modes, so identify the dominant purpose.",
+          "When answering an exam item, ask what the passage mainly does—not just what details it contains. A story may include description, but narration is dominant if the central purpose is to recount events."
+        ],
+        "bullets": [
+          "Identify common rhetorical modes.",
+          "Choose an appropriate structure for purpose and audience.",
+          "Distinguish a claim from its supporting reasons."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "Narration tells events in sequence.",
           "Description uses details to create a picture.",
           "Exposition explains a concept or process.",
-          "Argumentation supports a position with reasons and evidence."
+          "Argumentation supports a position with reasons and evidence.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "A text can combine modes; identify the dominant purpose.",
-          "An argument is not merely a strong opinion; it needs support."
+          "An argument is not merely a strong opinion; it needs support.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1676,10 +2146,10 @@ window.LESSONS = [
         "a": 1,
         "why": "It explains a process through information and steps.",
         "wrong": [
-          "It is not primarily telling a story.",
-          "It explains a process through information and steps.",
-          "It is not primarily creating a sensory picture.",
-          "Poetry is a literary form, not the dominant explanatory mode here."
+          "A. It is not primarily telling a story.",
+          "B. It explains a process through information and steps.",
+          "C. It is not primarily creating a sensory picture.",
+          "D. Poetry is a literary form, not the dominant explanatory mode here."
         ]
       }
     ]
@@ -1687,11 +2157,11 @@ window.LESSONS = [
   {
     "id": "gened-english-18",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Figures of Speech and Literary Devices",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Recognize simile, metaphor, personification, hyperbole, and irony.",
       "Explain how context affects figurative meaning.",
@@ -1699,25 +2169,51 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Literary devices create meaning, emphasis, imagery, rhythm, and emotional effect."
+          "Literary devices create meaning, emphasis, imagery, rhythm, and emotional effect.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "A simile compares using 'like' or 'as'; a metaphor makes a direct comparison; personification gives human qualities to something nonhuman; hyperbole deliberately exaggerates; and irony involves a meaningful contrast between expectation and reality or between words and intended meaning.",
+          "Interpret figurative language in context. Do not label every unusual phrase as a figure of speech. Ask what comparison, emphasis, sound pattern, or contrast the writer creates and what effect it has on the reader."
+        ],
+        "bullets": [
+          "Recognize simile, metaphor, personification, hyperbole, and irony.",
+          "Explain how context affects figurative meaning.",
+          "Distinguish literal from figurative language."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "Simile uses like or as: “Her voice is like music.”",
           "Metaphor directly identifies one thing with another: “Time is a thief.”",
           "Personification gives human qualities to nonhuman things.",
-          "Hyperbole is deliberate exaggeration."
+          "Hyperbole is deliberate exaggeration.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Not every comparison is a simile; check the wording and structure.",
-          "Irony is not simply any unexpected event; identify the contrast between expectation and reality."
+          "Irony is not simply any unexpected event; identify the contrast between expectation and reality.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1737,10 +2233,10 @@ window.LESSONS = [
         "a": 0,
         "why": "The wind is given a human action: whispering.",
         "wrong": [
-          "The wind is given a human action: whispering.",
-          "It is not an extreme exaggeration.",
-          "Repeated initial sounds are not the main device.",
-          "Wind does not literally whisper."
+          "A. The wind is given a human action: whispering.",
+          "B. It is not an extreme exaggeration.",
+          "C. Repeated initial sounds are not the main device.",
+          "D. Wind does not literally whisper."
         ]
       }
     ]
@@ -1748,11 +2244,11 @@ window.LESSONS = [
   {
     "id": "gened-english-19",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Oral Communication, Presentation, and Public Speaking",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Plan an introduction, body, and conclusion.",
       "Use voice, pacing, gestures, and visual aids effectively.",
@@ -1760,24 +2256,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Effective presentations have a clear purpose, organized ideas, suitable delivery, and audience engagement."
+          "Effective presentations have a clear purpose, organized ideas, suitable delivery, and audience engagement.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Plan a presentation around one clear purpose and a specific audience. Use an opening to gain attention and state the purpose, an organized body for the main points, and a conclusion that reinforces the message or gives a next step.",
+          "Delivery includes pace, volume, articulation, pauses, eye contact, posture, and gestures. Visual aids should be readable and directly support the message. Slides are prompts for the audience, not a script to read word for word."
+        ],
+        "bullets": [
+          "Plan an introduction, body, and conclusion.",
+          "Use voice, pacing, gestures, and visual aids effectively.",
+          "Respond to audience questions respectfully."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "A strong opening establishes relevance and purpose.",
           "Slides should support the speaker, not replace the speaker.",
-          "A speaker who does not know an answer can acknowledge the question and offer to verify it."
+          "A speaker who does not know an answer can acknowledge the question and offer to verify it.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Reading every slide word-for-word reduces audience engagement.",
-          "Visual aids should be readable, relevant, and accessible."
+          "Visual aids should be readable, relevant, and accessible.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1797,10 +2319,10 @@ window.LESSONS = [
         "a": 2,
         "why": "This response is honest and commits to verification.",
         "wrong": [
-          "Inventing information is dishonest.",
-          "Ignoring the question is unprofessional.",
-          "This response is honest and commits to verification.",
-          "Blaming the audience is disrespectful."
+          "A. Inventing information is dishonest.",
+          "B. Ignoring the question is unprofessional.",
+          "C. This response is honest and commits to verification.",
+          "D. Blaming the audience is disrespectful."
         ]
       }
     ]
@@ -1808,11 +2330,11 @@ window.LESSONS = [
   {
     "id": "gened-english-20",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Pragmatics, Register, and Language Variation",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Interpret implied meaning and speech acts.",
       "Distinguish formal, consultative, casual, and intimate language use.",
@@ -1820,24 +2342,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Pragmatics studies how context shapes meaning. Register and language choices vary with audience, relationship, purpose, and setting."
+          "Pragmatics studies how context shapes meaning. Register and language choices vary with audience, relationship, purpose, and setting.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Pragmatics studies how people use and interpret language in context. A sentence's literal form may differ from its communicative function: 'Can you pass the paper?' is grammatically a question but commonly functions as a polite request.",
+          "Register is the level or style of language selected for a situation. Consider audience, relationship, setting, purpose, and channel. Respect dialects and language varieties; judge whether a choice fits the context rather than treating one variety as proof of intelligence."
+        ],
+        "bullets": [
+          "Interpret implied meaning and speech acts.",
+          "Distinguish formal, consultative, casual, and intimate language use.",
+          "Respect language variation while choosing context-appropriate forms."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "“Could you close the door?” is grammatically a question but functions as a request.",
           "A job interview generally calls for a formal or consultative register.",
-          "A speaker may shift register depending on audience and setting."
+          "A speaker may shift register depending on audience and setting.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Literal meaning and intended meaning may differ.",
-          "Language variation is not automatically evidence of low intelligence; appropriateness depends on context."
+          "Language variation is not automatically evidence of low intelligence; appropriateness depends on context.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1857,10 +2405,10 @@ window.LESSONS = [
         "a": 0,
         "why": "A respectful, formal request better fits the relationship and setting.",
         "wrong": [
-          "A respectful, formal request better fits the relationship and setting.",
-          "Slang may make the message less appropriate.",
-          "All caps can appear as shouting.",
-          "The request can remain while the tone is improved."
+          "A. A respectful, formal request better fits the relationship and setting.",
+          "B. Slang may make the message less appropriate.",
+          "C. All caps can appear as shouting.",
+          "D. The request can remain while the tone is improved."
         ]
       }
     ]
@@ -1868,11 +2416,11 @@ window.LESSONS = [
   {
     "id": "gened-english-21",
     "area": "GenEd",
-    "subject": "General Education — English",
+    "subject": "English",
     "title": "Editing, Revision, and Error Analysis",
-    "level": "Foundation",
-    "minutes": 30,
-    "status": "Content draft — source/TOS audit pending",
+    "level": "Core",
+    "minutes": 25,
+    "status": "Draft — needs authoritative source and competency audit",
     "objectives": [
       "Distinguish revising from editing and proofreading.",
       "Diagnose common sentence-level errors.",
@@ -1880,24 +2428,50 @@ window.LESSONS = [
     ],
     "sections": [
       {
-        "h": "Core lesson",
+        "h": "1. The main idea",
         "p": [
-          "Revision improves ideas, organization, and clarity. Editing corrects grammar, usage, punctuation, and spelling. Proofreading catches final errors."
+          "Revision improves ideas, organization, and clarity. Editing corrects grammar, usage, punctuation, and spelling. Proofreading catches final errors.",
+          "In simple terms, this topic is about understanding not only the definition but also how the idea works in a real communication, reading, writing, or classroom situation."
         ]
       },
       {
-        "h": "Examples",
+        "h": "2. Understand the important concepts",
+        "p": [
+          "Revision works on the big picture: purpose, ideas, evidence, organization, and paragraph flow. Editing improves sentence-level correctness and clarity, including grammar, word choice, punctuation, and consistency. Proofreading is the final close check for remaining surface errors.",
+          "A useful order is to revise first, edit second, and proofread last. Reading aloud, checking one type of error at a time, and reviewing a printed or differently displayed copy can reveal problems that are easy to miss."
+        ],
+        "bullets": [
+          "Distinguish revising from editing and proofreading.",
+          "Diagnose common sentence-level errors.",
+          "Use a systematic review process."
+        ]
+      },
+      {
+        "h": "3. Examples and practical application",
         "p": [
           "Revision: reorganize paragraphs or add missing evidence.",
           "Editing: correct subject-verb agreement and punctuation.",
-          "Proofreading: catch a final typo before submission."
+          "Proofreading: catch a final typo before submission.",
+          "LET approach: underline the situation clue, name the concept being tested, and choose the response that best fits the purpose and evidence in the question."
         ]
       },
       {
-        "h": "Common exam traps",
+        "h": "4. How to analyze a situational question",
+        "p": [
+          "Step 1: Read the whole situation before looking at the choices.",
+          "Step 2: Identify the task or problem. Is the item asking you to interpret, classify, correct, evaluate, or choose an action?",
+          "Step 3: Match the clue to the concept. Do not rely on one keyword if the rest of the sentence points elsewhere.",
+          "Step 4: Eliminate choices that are unrelated, too extreme, unsupported, or inappropriate for the audience and context.",
+          "Step 5: Check that your selected answer solves the problem stated in the question."
+        ]
+      },
+      {
+        "h": "5. Common mistakes and exam traps",
         "p": [
           "Do not focus only on spelling when the argument itself is unclear.",
-          "Reading aloud can help detect awkward wording and missing words."
+          "Reading aloud can help detect awkward wording and missing words.",
+          "A familiar word in an option does not automatically make it correct. The best answer must fit the complete situation.",
+          "When two options seem possible, choose the one that is more accurate, relevant, and directly supported by the question."
         ]
       }
     ],
@@ -1917,10 +2491,10 @@ window.LESSONS = [
         "a": 1,
         "why": "Reorganizing ideas and structure is revision.",
         "wrong": [
-          "Proofreading catches surface errors.",
-          "Reorganizing ideas and structure is revision.",
-          "Copying reproduces text.",
-          "Citation acknowledges sources."
+          "A. Proofreading catches surface errors.",
+          "B. Reorganizing ideas and structure is revision.",
+          "C. Copying reproduces text.",
+          "D. Citation acknowledges sources."
         ]
       }
     ]

@@ -1,27 +1,20 @@
-# LET Review Hub — Full Replacement Website Package
+# LET Review Hub — Corrected Lesson & Curriculum Integration Package
 
-This package consolidates the current website into complete replacement files. It avoids adding separate adapter or topic-access scripts.
+## What this update fixes
+- Loads the curriculum compatibility adapter in the correct script order.
+- Consolidates the original starter lessons and the 21-topic English content into one lesson library.
+- Expands the 21 English modules with plain-language explanations, practical examples, a step-by-step LET question method, and exam traps.
+- Improves topic-to-lesson matching so relevant curriculum topics can open their published lessons.
+- Bumps the service-worker cache version so phones can receive the updated files.
 
-## Included
-- `index.html`, `styles.css`, `app.js`, `sw.js` — full app shell, mobile layout, navigation, lesson reader, mastery tracker, local progress, practice, tutor fallback, review queue, backup/restore, and PWA caching.
-- `curriculum.js` — the 25-grouping curriculum and its built-in compatibility adapter.
-- `lessons.js` — 25 lesson modules: 4 original starter lessons plus 21 additional English modules (22 English modules total).
-- `questions.js`, `manifest.webmanifest`, `icon.svg`, `.nojekyll`.
-- `supabase/schema.sql` and `supabase/functions/ai-tutor/index.ts` — retained backend scaffolding, not deployed/configured by this package.
+## Upload
+Upload the extracted files to the repository root and replace matching files. Keep `supabase/` as a folder if uploading through a desktop file picker that supports folder upload. The website can display lessons without deploying Supabase; backend setup is separate.
 
-## Replace the website files
-1. Open the GitHub repository: https://github.com/mindoa293-hub/website-README.md
-2. Upload **all files and folders from this ZIP** to the repository root. Choose **replace** when GitHub asks about files with the same names.
-3. Keep the folder structure for `supabase/`.
-4. Commit to the `main` branch. GitHub Pages should redeploy automatically.
-5. Open the website and hard-refresh. On Android, if an old version remains, open the site once in an Incognito tab to test the fresh cache.
+## Content status — important
+This package contains 25 lesson modules: 22 English (including Parts of Speech), 2 Professional Education, and 1 Home Economics. It does **not** yet contain complete lessons for all 399 curriculum topics. The 21 expanded English modules are still instructional drafts pending review against authoritative references and the current PRC Table of Specifications. The four foundation lessons are also drafts pending source audit. Do not treat this as complete coverage or official PRC material.
 
-## Important content and feature status
-- The 25 subject groupings and topic mastery tracker are included. Every topic has an Open lesson action. Published lessons open; topics without a completed module show an honest development notice.
-- The lesson library currently contains 25 modules (including 22 English modules, 2 ProfEd modules, and 1 Home Economics module), **not completed lessons for all 399 curriculum topics**.
-- Lesson content and questions are original study drafts. They remain marked as drafts pending authoritative source and current PRC TOS audit. Do not treat them as official PRC questions or a guarantee of exam coverage.
-- Google sign-in, secure cloud accounts/sync, the mandatory daily 200-question challenge, and a live AI tutor are **not activated** in this package. The tutor UI has a local fallback; Supabase files are scaffolding only and require secure configuration/deployment. No API keys belong in browser code.
-- Existing progress is saved in the browser's local storage. Export a backup before replacing/clearing browser data.
+## Still not activated
+Google login, cloud accounts/progress sync, the mandatory daily 200-question challenge, and the live AI tutor are not activated. Supabase files are backend scaffolding only.
 
-## Script order
-`index.html` loads `curriculum.js`, `questions.js`, `lessons.js`, and then `app.js`. The curriculum adapter and topic-open behavior are already built into the first and last files; no extra script tags are needed.
+## Existing progress
+Progress remains in browser local storage under the same key. Export a backup before making major changes.
