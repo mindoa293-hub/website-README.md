@@ -9,3 +9,6 @@
 /* Topic lesson action: wraps cleanly on narrow phone screens. */
 .topic-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.topic-open-lesson{font-size:12px;padding:8px 10px;white-space:nowrap}.topic-unpublished{padding:8px 2px}.topic-unpublished .lesson-callout{margin:18px 0}
 @media(max-width:520px){.topic-actions{width:100%;justify-content:flex-start}.topic-actions select{min-width:120px;max-width:100%}.topic-open-lesson{min-height:38px}}
+
+/* English assessment pilot */
+.assessment-topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.assessment-topic{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line,#ddd);border-radius:12px;padding:12px}.assessment-topic p{margin:5px 0 0}.assessment-topic .btn{white-space:nowrap}@media(max-width:560px){.assessment-topic{align-items:flex-start;flex-direction:column}.assessment-topic .btn{width:100%}}
