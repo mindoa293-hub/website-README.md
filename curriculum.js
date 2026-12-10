@@ -2265,3 +2265,11 @@ window.LET_REVIEW_CURRICULUM = {
     }
   ]
 };
+
+
+/* Built-in compatibility mapping for the LET Review Hub app. */
+(() => {
+  const source = window.LET_REVIEW_CURRICULUM;
+  if (!source || !Array.isArray(source.subjects)) { console.error("LET Review Hub curriculum data missing."); return; }
+  window.CURRICULUM = source.subjects.map(subject => ({ area: subject.group, name: subject.name, topics: (subject.topics || []).map(topic => topic.title) }));
+})();
