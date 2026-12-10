@@ -1,6 +1,6 @@
 
-/* LET Review Hub Service Worker */
-const CACHE = "let-review-hub-v1.5.1";
+/* LET Review Hub — Updated Service Worker */
+const CACHE = "let-review-hub-v1.5.2";
 
 const FILES = [
   "./",
@@ -51,19 +51,30 @@ self.addEventListener("fetch", event => {
     return;
   }
 
-  event.respondWith(
-    caches.match(request).then(cached => {
-      if (cached) return cached;
+  const isAppFile =
+    url.pathname.endsWith(".html") ||
+    url.pathname.endsWith(".js") ||
+    url.pathname.endsWith(".css");
 
-      return fetch(request).then(response => {
-        if (response.ok) {
-          const copy = response.clone();
-          caches.open(CACHE).then(cache => {
-            cache.put(request, copy);
-          });
-        }
-        return response;
-      }).catch(() => caches.match("./index.html"));
-    })
-  );
+  if (isAppFile) {
+    event.respondWith(
+      fetch(request)
+        .then(response => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then(cache =>
+              cache.put(request, copy)
+            );
+          }
+          return response;
+        })
+        .catch(() => caches.match(request))
+    );
+  } else {
+    event.respondWith(
+      caches.match(request).then(cached =>
+        cached || fetch(request)
+      )
+    );
+  }
 });
