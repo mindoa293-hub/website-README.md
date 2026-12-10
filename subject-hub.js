@@ -1,906 +1,848 @@
 
 /* LET Review Hub — Subject Hub
-   Organized subject pages with individual subtopic cards.
-   Requires:
-   curriculum.js
-   curriculum-adapter.js
-   lessons.js
-   app.js
-   english-assessments.js
-   subject-hub.css
-*/
-(() => {
-  "use strict";
+   Complete shared stylesheet.
+   Supports all subject groups and lesson pages.
+   Keeps existing colors, borders, and card design. */
 
-  const curriculum = window.LET_REVIEW_CURRICULUM;
+/* =========================================
+   MAIN SUBJECTS PAGE
+========================================= */
 
-  if (!curriculum || !Array.isArray(curriculum.subjects)) {
-    console.error("Subject Hub: curriculum data is unavailable.");
-    return;
+#page-subjects {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+#page-subjects > .page-heading {
+  margin-bottom: 28px;
+}
+
+#page-subjects > .page-heading h1 {
+  font-size: clamp(28px, 3.5vw, 36px);
+  line-height: 1.2;
+}
+
+#page-subjects > .page-heading p.muted {
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* =========================================
+   SUBJECT GROUPS
+========================================= */
+
+.subject-hub-group {
+  margin: 28px 0 36px;
+}
+
+.subject-hub-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 15px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid var(--line);
+}
+
+.subject-hub-group-head > div {
+  min-width: 0;
+}
+
+.subject-hub-group-head .eyebrow {
+  margin-bottom: 6px;
+}
+
+.subject-hub-group-head h2 {
+  margin: 0;
+  font-size: clamp(20px, 2.2vw, 24px);
+  line-height: 1.3;
+}
+
+.subject-hub-group-head p.muted {
+  margin: 5px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.subject-hub-group-icon {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  font-size: 25px;
+}
+
+/* =========================================
+   SUBJECT CARDS
+========================================= */
+
+.subject-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.subject-hub-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  min-width: 0;
+  min-height: 116px;
+  width: 100%;
+  padding: 16px 17px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  border-radius: 14px;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.subject-hub-card:hover {
+  border-color: #a6cbb9;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(25, 55, 46, .09);
+}
+
+.subject-hub-card:focus-visible,
+.subject-hub-tool:focus-visible {
+  outline: 3px solid #70a98d;
+  outline-offset: 3px;
+}
+
+.subject-hub-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.subject-hub-card-top b {
+  display: block;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.45;
+  font-weight: 750;
+}
+
+.subject-hub-card-top span {
+  flex: 0 0 auto;
+  color: var(--green);
+  font-size: 23px;
+  line-height: 1;
+}
+
+.subject-hub-card small {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 12px;
+  padding: 3px 8px;
+  border-radius: 20px;
+  background: var(--green2);
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.subject-hub-status {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* =========================================
+   INDIVIDUAL SUBJECT PAGE
+========================================= */
+
+.subject-hub-back {
+  margin-bottom: 17px;
+}
+
+.subject-hub-title {
+  margin-bottom: 18px;
+  padding: 19px 20px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.subject-hub-title .eyebrow {
+  margin-bottom: 7px;
+}
+
+.subject-hub-title h2 {
+  font-size: clamp(24px, 3vw, 30px);
+  line-height: 1.25;
+  margin: 0 0 6px;
+}
+
+.subject-hub-title p.muted {
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* =========================================
+   SUBJECT TOOLS
+========================================= */
+
+.subject-hub-tools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 18px 0;
+}
+
+.subject-hub-tool {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-width: 0;
+  min-height: 90px;
+  padding: 15px 16px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fff;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: background .15s ease, border-color .15s ease, transform .15s ease;
+}
+
+.subject-hub-tool:hover {
+  background: #f8fbf9;
+  border-color: #a6cbb9;
+  transform: translateY(-1px);
+}
+
+.subject-hub-tool b {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.subject-hub-tool small {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* =========================================
+   SUBJECT WORKSPACE
+========================================= */
+
+.subject-hub-workspace {
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.subject-hub-workspace h3 {
+  margin: 0 0 14px;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+/* =========================================
+   INDIVIDUAL SUBTOPIC CARDS
+========================================= */
+
+.subject-hub-topic-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.subject-hub-topic {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+  min-height: 100px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+
+.subject-hub-topic:hover {
+  border-color: #a6cbb9;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(25, 55, 46, .07);
+}
+
+.subject-hub-topic-number {
+  flex: 0 0 36px;
+  width: 36px;
+  padding: 7px 4px;
+  border-radius: 9px;
+  background: var(--green2);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.subject-hub-topic-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.subject-hub-topic-info b {
+  display: block;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.subject-hub-topic-status {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* =========================================
+   LESSON LIST — ALL SUBJECTS
+========================================= */
+
+.subject-hub-lesson-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+  counter-reset: lesson-card;
+}
+
+.subject-hub-lesson-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  min-height: 120px;
+  padding: 18px 18px 17px 64px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  text-align: left;
+  cursor: pointer;
+  counter-increment: lesson-card;
+  transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+
+.subject-hub-lesson-card::before {
+  content: counter(lesson-card, decimal-leading-zero);
+  position: absolute;
+  top: 18px;
+  left: 17px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--green2);
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.subject-hub-lesson-card:hover {
+  border-color: #a6cbb9;
+  transform: translateY(-2px);
+  box-shadow: 0 9px 22px rgba(25, 55, 46, .08);
+}
+
+.subject-hub-lesson-card:focus-visible {
+  outline: 3px solid #70a98d;
+  outline-offset: 3px;
+}
+
+.subject-hub-lesson-card b {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.subject-hub-lesson-card small {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* Lesson section introduction */
+.subject-hub-workspace > p.muted {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+/* =========================================
+   LESSON READER
+========================================= */
+
+#subjectHubLessonReader {
+  min-width: 0;
+  margin-top: 24px;
+}
+
+.subject-hub-lesson {
+  min-width: 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.subject-hub-lesson-meta {
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.subject-hub-lesson > h2 {
+  margin: 0 0 22px;
+  color: var(--ink);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.3;
+}
+
+.subject-hub-lesson > h3 {
+  margin: 24px 0 12px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.subject-hub-lesson p {
+  margin: 10px 0;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--ink);
+}
+
+.subject-hub-lesson li {
+  margin: 7px 0;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.subject-hub-lesson ul {
+  padding-left: 22px;
+  margin: 10px 0 18px;
+}
+
+.subject-hub-lesson-section {
+  margin: 22px 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fff;
+}
+
+.subject-hub-lesson-section h3 {
+  margin: 0 0 12px;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.subject-hub-lesson-section p:first-of-type {
+  margin-top: 0;
+}
+
+.subject-hub-lesson-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Study tip */
+.subject-hub-callout {
+  margin: 18px 0 22px;
+  padding: 16px 18px;
+  border-left: 4px solid var(--green);
+  border-radius: 9px;
+  background: var(--green2);
+}
+
+.subject-hub-callout b {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--green);
+  font-size: 13px;
+}
+
+.subject-hub-callout p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Tables */
+.subject-hub-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 15px 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.subject-hub-table-wrap table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.subject-hub-table-wrap th,
+.subject-hub-table-wrap td {
+  padding: 11px 13px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+.subject-hub-table-wrap th {
+  background: #f5f8f6;
+  font-weight: 750;
+}
+
+.subject-hub-table-wrap tr:last-child td {
+  border-bottom: 0;
+}
+
+/* LET exam reminders */
+.subject-hub-traps {
+  background: #f8fbf9;
+  border-color: #dce9e1;
+}
+
+/* =========================================
+   LESSON CHECK / QUESTIONS
+========================================= */
+
+.subject-hub-lesson-check {
+  margin-top: 25px;
+  padding: 19px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+}
+
+.subject-hub-lesson-check > h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+.subject-hub-question {
+  margin: 17px 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: #fff;
+}
+
+.subject-hub-question > b {
+  display: block;
+  margin-bottom: 13px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.subject-hub-question label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 9px 0;
+  padding: 10px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.subject-hub-question label:hover {
+  background: #f8fbf9;
+  border-color: #a6cbb9;
+}
+
+.subject-hub-question label input {
+  flex: 0 0 auto;
+  margin-top: 4px;
+  accent-color: var(--green);
+}
+
+.subject-hub-question-feedback {
+  margin-top: 12px;
+}
+
+.subject-hub-feedback {
+  padding: 13px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.subject-hub-feedback.good {
+  background: #eef8f1;
+  border: 1px solid #cce7d4;
+}
+
+.subject-hub-feedback.bad {
+  background: #fff4f2;
+  border: 1px solid #f0d4ce;
+}
+
+.subject-hub-feedback p {
+  margin: 7px 0;
+  font-size: 13px;
+}
+
+.subject-hub-feedback ul {
+  padding-left: 20px;
+  margin: 8px 0 0;
+}
+
+.subject-hub-feedback li {
+  font-size: 12px;
+  margin: 5px 0;
+}
+
+.subject-hub-result {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: #f8fbf9;
+}
+
+.subject-hub-result > b {
+  font-size: 17px;
+}
+
+.subject-hub-result p {
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+/* =========================================
+   NOTES AND PLACEHOLDERS
+========================================= */
+
+.subject-hub-note,
+.subject-hub-placeholder {
+  margin-top: 15px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: #f5f8f6;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.subject-hub-placeholder p {
+  margin: 7px 0;
+}
+
+#englishAssessmentRoot {
+  min-width: 0;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 760px) {
+
+  #page-subjects > .page-heading {
+    margin-bottom: 23px;
   }
 
-  const groups = [
-    {
-      id: "GenEd",
-      title: "General Education",
-      description: "Build broad knowledge and communication skills.",
-      icon: "📘"
-    },
-    {
-      id: "ProfEd",
-      title: "Professional Education",
-      description: "Understand learners, teaching, assessment, and the profession.",
-      icon: "🎓"
-    },
-    {
-      id: "Major",
-      title: "Major / Specialization",
-      description: "Develop technical and specialization knowledge.",
-      icon: "🧰"
-    }
-  ];
-
-  const esc = value =>
-    String(value ?? "").replace(/[&<>"']/g, c => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;"
-    })[c]);
-
-  const norm = value =>
-    String(value ?? "")
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, " ")
-      .trim();
-
-  const lessonBank = Array.isArray(window.LESSONS)
-    ? window.LESSONS
-    : [];
-
-  const storageKey = "letReviewHub_subjectLessonAttempts_v1";
-
-  let lessonAttempts = {};
-
-  try {
-    lessonAttempts = JSON.parse(
-      localStorage.getItem(storageKey) || "{}"
-    );
-  } catch (_) {}
-
-  // Load Subject Hub stylesheet.
-  if (!document.querySelector('link[href="subject-hub.css"]')) {
-    const style = document.createElement("link");
-    style.rel = "stylesheet";
-    style.href = "subject-hub.css";
-    document.head.appendChild(style);
+  .subject-hub-group {
+    margin: 24px 0 31px;
   }
 
-  const nav = document.querySelector(".sidebar nav");
-  const main = document.querySelector("#main");
-
-  if (!nav || !main) {
-    console.error("Subject Hub: expected navigation or main element.");
-    return;
+  .subject-hub-group-head {
+    gap: 12px;
+    margin-bottom: 12px;
+    padding-bottom: 11px;
   }
 
-  // Create My Subjects navigation entry.
-  let link = nav.querySelector('[data-page="subjects"]');
-
-  if (!link) {
-    link = document.createElement("a");
-    link.className = "nav-link";
-    link.href = "#subjects";
-    link.dataset.page = "subjects";
-    link.innerHTML = '▦ <span>My Subjects</span>';
-
-    const curriculumLink = nav.querySelector(
-      '[data-page="curriculum"]'
-    );
-
-    if (curriculumLink) {
-      curriculumLink.insertAdjacentElement("afterend", link);
-    } else {
-      nav.appendChild(link);
-    }
+  .subject-hub-group-head h2 {
+    font-size: 20px;
   }
 
-  // Create the My Subjects page.
-  let page = document.getElementById("page-subjects");
-
-  if (!page) {
-    page = document.createElement("section");
-    page.className = "page";
-    page.id = "page-subjects";
-
-    page.innerHTML = `
-      <div class="page-heading">
-        <p class="eyebrow">YOUR ORGANIZED REVIEW LIBRARY</p>
-        <h1>My Subjects</h1>
-        <p class="muted">
-          Choose a subject to open its own learning space.
-        </p>
-      </div>
-
-      <div id="subjectHubHome"></div>
-      <div id="subjectHubDetail" class="hidden"></div>
-    `;
-
-    const practice = document.getElementById("page-practice");
-
-    if (practice) {
-      main.insertBefore(page, practice);
-    } else {
-      main.appendChild(page);
-    }
+  .subject-hub-group-head p.muted {
+    font-size: 12px;
   }
 
-  const home = page.querySelector("#subjectHubHome");
-  const detail = page.querySelector("#subjectHubDetail");
-
-  let currentSubject = null;
-
-  // --------------------------------------------------
-  // SUBJECT GROUPS
-  // --------------------------------------------------
-
-  function showSubjects() {
-    currentSubject = null;
-
-    detail.classList.add("hidden");
-    home.classList.remove("hidden");
-
-    home.innerHTML = groups.map(group => {
-      const subjects = curriculum.subjects.filter(
-        subject => subject.group === group.id
-      );
-
-      return `
-        <section class="subject-hub-group">
-
-          <div class="subject-hub-group-head">
-            <div>
-              <p class="eyebrow">${esc(group.id)}</p>
-              <h2>${esc(group.title)}</h2>
-              <p class="muted">
-                ${esc(group.description)}
-              </p>
-            </div>
-
-            <span class="subject-hub-group-icon">
-              ${group.icon}
-            </span>
-          </div>
-
-          <div class="subject-hub-grid">
-
-            ${subjects.map(subject => `
-              <button
-                class="subject-hub-card"
-                type="button"
-                data-subject="${esc(subject.id)}"
-              >
-                <span class="subject-hub-card-top">
-                  <b>${esc(subject.name)}</b>
-                  <span>›</span>
-                </span>
-
-                <small>
-                  ${(subject.topics || []).length} topics
-                </small>
-
-                <span class="subject-hub-status">
-                  ${esc(subject.status || "Draft")} curriculum
-                </span>
-              </button>
-            `).join("")}
-
-          </div>
-        </section>
-      `;
-    }).join("");
-
-    home.querySelectorAll("[data-subject]").forEach(button => {
-      button.addEventListener("click", () => {
-        openSubject(button.dataset.subject);
-      });
-    });
+  .subject-hub-group-icon {
+    width: 43px;
+    height: 43px;
+    font-size: 22px;
   }
 
-  // --------------------------------------------------
-  // INDIVIDUAL SUBJECT PAGE
-  // --------------------------------------------------
-
-  function lessonsFor(subject) {
-    const subjectName = norm(subject.name);
-
-    return lessonBank.filter(lesson => {
-      const lessonName = norm(lesson.subject);
-
-      if (subjectName === "english") {
-        return lessonName === "english";
-      }
-
-      if (subjectName === "tle home economics") {
-        return lessonName.includes("home economics");
-      }
-
-      return (
-        lessonName === subjectName ||
-        lessonName.includes(subjectName) ||
-        subjectName.includes(lessonName)
-      );
-    });
+  .subject-hub-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
   }
 
-  function openSubject(id) {
-    const subject = curriculum.subjects.find(
-      item => item.id === id
-    );
-
-    if (!subject) return;
-
-    currentSubject = subject;
-
-    home.classList.add("hidden");
-    detail.classList.remove("hidden");
-
-    // NEW: Individual subtopic card markup.
-    const topicItems = (subject.topics || [])
-      .map((topic, index) => `
-        <article class="subject-hub-topic">
-
-          <span class="subject-hub-topic-number">
-            ${String(index + 1).padStart(2, "0")}
-          </span>
-
-          <div class="subject-hub-topic-info">
-            <b>${esc(topic.title)}</b>
-
-            <span class="subject-hub-topic-status">
-              ${esc(topic.status || "Draft")}
-            </span>
-          </div>
-
-        </article>
-      `).join("");
-
-    detail.innerHTML = `
-      <button
-        type="button"
-        class="btn btn-light subject-hub-back"
-        id="subjectHubBack"
-      >
-        ← All subjects
-      </button>
-
-      <div class="subject-hub-title">
-        <p class="eyebrow">
-          ${
-            subject.group === "GenEd"
-              ? "GENERAL EDUCATION"
-              : subject.group === "ProfEd"
-                ? "PROFESSIONAL EDUCATION"
-                : "MAJOR / SPECIALIZATION"
-          }
-        </p>
-
-        <h2>${esc(subject.name)}</h2>
-
-        <p class="muted">
-          ${(subject.topics || []).length} curriculum topics
-          · Your dedicated study space
-        </p>
-      </div>
-
-      <div class="subject-hub-tools">
-
-        <button
-          type="button"
-          class="subject-hub-tool"
-          data-hub-tab="lessons"
-        >
-          <b>📖 Lessons</b>
-          <small>Open published explanations and examples</small>
-        </button>
-
-        <button
-          type="button"
-          class="subject-hub-tool"
-          data-hub-tab="assessments"
-        >
-          <b>✍️ Topic assessments</b>
-          <small>Practice and check your understanding</small>
-        </button>
-
-        <button
-          type="button"
-          class="subject-hub-tool"
-          data-hub-tab="comprehensive"
-        >
-          <b>🏅 Comprehensive exam</b>
-          <small>Mixed questions from this subject</small>
-        </button>
-
-        <button
-          type="button"
-          class="subject-hub-tool"
-          data-hub-tab="progress"
-        >
-          <b>📊 Subject progress</b>
-          <small>Track your learning and mastery</small>
-        </button>
-
-      </div>
-
-      <div
-        id="subjectHubWorkspace"
-        class="subject-hub-workspace"
-      >
-        <h3>Topics in ${esc(subject.name)}</h3>
-
-        <div class="subject-hub-topic-list">
-          ${topicItems}
-        </div>
-      </div>
-    `;
-
-    detail.querySelector("#subjectHubBack")
-      .addEventListener("click", showSubjects);
-
-    detail.querySelectorAll("[data-hub-tab]")
-      .forEach(button => {
-        button.addEventListener("click", () => {
-          openSection(subject, button.dataset.hubTab);
-        });
-      });
-
-    openSection(subject, "lessons");
+  .subject-hub-card {
+    min-height: 0;
+    padding: 15px 16px;
   }
 
-  // --------------------------------------------------
-  // SUBJECT SECTIONS
-  // --------------------------------------------------
-
-  function openSection(subject, tab) {
-    const workspace = detail.querySelector(
-      "#subjectHubWorkspace"
-    );
-
-    if (!workspace) return;
-
-    if (tab === "lessons") {
-      renderLessons(subject, workspace);
-      return;
-    }
-
-    if (
-      tab === "assessments" &&
-      norm(subject.name) === "english"
-    ) {
-      workspace.innerHTML = `
-        <h3>English topic assessments</h3>
-
-        <p class="muted">
-          You may retake assessments as often as needed.
-          The two-pass mastery requirement remains 80% or
-          higher on two separate attempts.
-        </p>
-
-        <div id="englishAssessmentRoot">
-          <p class="muted">
-            Loading English assessments…
-          </p>
-        </div>
-      `;
-
-      // Load the assessment script without duplicating
-      // the original static script element.
-      const existing = document.querySelector(
-        'script[data-english-assessment-loader]'
-      );
-
-      if (existing) existing.remove();
-
-      const script = document.createElement("script");
-
-      script.src =
-        "english-assessments.js?v=unlimited-retries-2";
-
-      script.dataset.englishAssessmentLoader = "true";
-
-      script.onerror = () => {
-        const root = workspace.querySelector(
-          "#englishAssessmentRoot"
-        );
-
-        if (root) {
-          root.innerHTML = `
-            <p class="muted">
-              Could not load english-assessments.js.
-              Check that the file is in the repository root.
-            </p>
-          `;
-        }
-      };
-
-      document.body.appendChild(script);
-      return;
-    }
-
-    const labels = {
-      assessments: [
-        "Topic assessments",
-        "Assessments for this subject will appear here as their question banks are published. Retakes will not be capped."
-      ],
-
-      comprehensive: [
-        "Comprehensive exam",
-        "The subject comprehensive exam will appear here when its question bank and mastery gate are ready. Once available, retakes will be unlimited."
-      ],
-
-      progress: [
-        "Subject progress",
-        "Subject-specific lesson completion, assessment attempts, scores, and delayed retention will be summarized here."
-      ]
-    };
-
-    const [heading, message] =
-      labels[tab] || labels.lessons;
-
-    workspace.innerHTML = `
-      <h3>${heading}</h3>
-
-      <div class="subject-hub-placeholder">
-        <b>${esc(subject.name)}</b>
-
-        <p>${esc(message)}</p>
-
-        <p class="muted">
-          This section will show real content only after
-          it has been published and checked.
-        </p>
-      </div>
-    `;
+  .subject-hub-card-top b {
+    font-size: 15px;
   }
 
-  // --------------------------------------------------
-  // LESSON LIBRARY
-  // --------------------------------------------------
-
-  function renderLessons(subject, workspace) {
-    const lessons = lessonsFor(subject);
-
-    if (!lessons.length) {
-      workspace.innerHTML = `
-        <h3>${esc(subject.name)} lessons</h3>
-
-        <div class="subject-hub-placeholder">
-          <b>No full lesson published yet</b>
-
-          <p>
-            The curriculum topics are listed, but complete
-            lessons for this subject have not yet been added
-            to the lesson library.
-          </p>
-        </div>
-      `;
-      return;
-    }
-
-    workspace.innerHTML = `
-      <h3>${esc(subject.name)} lessons</h3>
-
-      <p class="muted">
-        Choose a lesson to study. Completed lesson checks
-        can be repeated without a retry limit.
-      </p>
-
-      <div class="subject-hub-lesson-list">
-        ${lessons.map(lesson => `
-          <button
-            type="button"
-            class="subject-hub-lesson-card"
-            data-lesson-id="${esc(lesson.id)}"
-          >
-            <b>${esc(lesson.title)}</b>
-
-            <small>
-              ${esc(lesson.level || "Lesson")}
-              · ${Number(lesson.minutes) || 0} min
-              · ${esc(lesson.status || "Draft")}
-            </small>
-          </button>
-        `).join("")}
-      </div>
-
-      <div id="subjectHubLessonReader"></div>
-    `;
-
-    workspace.querySelectorAll("[data-lesson-id]")
-      .forEach(button => {
-        button.addEventListener("click", () => {
-          renderLesson(
-            lessons.find(
-              lesson => lesson.id === button.dataset.lessonId
-            ),
-            workspace
-          );
-        });
-      });
-
-    if (lessons.length === 1) {
-      renderLesson(lessons[0], workspace);
-    }
+  .subject-hub-card small {
+    margin-top: 9px;
   }
 
-  function renderLesson(lesson, workspace) {
-    if (!lesson) return;
-
-    const reader = workspace.querySelector(
-      "#subjectHubLessonReader"
-    );
-
-    if (!reader) return;
-
-    const attempts =
-      lessonAttempts[lesson.id]?.attempts || 0;
-
-    reader.innerHTML = `
-      <article class="subject-hub-lesson">
-
-        <div class="subject-hub-lesson-meta">
-          ${esc(lesson.subject)}
-          · ${Number(lesson.minutes) || 0} minutes
-          · ${esc(lesson.status || "Draft")}
-        </div>
-
-        <h2>${esc(lesson.title)}</h2>
-
-        <h3>Learning objectives</h3>
-
-        <ul>
-          ${(lesson.objectives || [])
-            .map(item => `<li>${esc(item)}</li>`)
-            .join("")}
-        </ul>
-
-        <div class="subject-hub-callout">
-          <b>Study tip</b>
-
-          <p>
-            Read one section at a time. Pause and explain
-            the idea in your own words. Try to explain why
-            each example is correct.
-          </p>
-        </div>
-
-        ${(lesson.sections || []).map(section => `
-          <section class="subject-hub-lesson-section">
-
-            <h3>${esc(section.h)}</h3>
-
-            ${(section.p || [])
-              .map(p => `<p>${formatText(p)}</p>`)
-              .join("")}
-
-            ${
-              section.bullets?.length
-                ? `<ul>${section.bullets
-                    .map(item => `<li>${formatText(item)}</li>`)
-                    .join("")}</ul>`
-                : ""
-            }
-
-            ${
-              section.table?.length
-                ? `
-                  <div class="subject-hub-table-wrap">
-                    <table>
-                      <tbody>
-                        ${section.table.map((row, ri) => `
-                          <tr>
-                            ${row.map(cell =>
-                              ri === 0
-                                ? `<th>${formatText(cell)}</th>`
-                                : `<td>${formatText(cell)}</td>`
-                            ).join("")}
-                          </tr>
-                        `).join("")}
-                      </tbody>
-                    </table>
-                  </div>
-                `
-                : ""
-            }
-
-          </section>
-        `).join("")}
-
-        ${(lesson.traps || []).length
-          ? `
-            <section class="subject-hub-lesson-section subject-hub-traps">
-              <h3>LET exam reminders</h3>
-
-              <ul>
-                ${lesson.traps
-                  .map(item => `<li>${esc(item)}</li>`)
-                  .join("")}
-              </ul>
-            </section>
-          `
-          : ""
-        }
-
-        ${(lesson.questions || []).length
-          ? `
-            <section class="subject-hub-lesson-check">
-
-              <h3>Lesson check</h3>
-
-              <p class="muted">
-                Attempt ${attempts + 1}.
-                You can retry this check as many times as you need.
-              </p>
-
-              <div id="subjectHubLessonQuestions">
-                ${lesson.questions.map((q, i) => `
-                  <div
-                    class="subject-hub-question"
-                    data-question="${i}"
-                  >
-                    <b>${i + 1}. ${esc(q.q)}</b>
-
-                    <div>
-                      ${(q.opts || []).map((option, j) => `
-                        <label>
-                          <input
-                            type="radio"
-                            name="shq${i}"
-                            value="${j}"
-                          >
-
-                          <span>
-                            ${"ABCD"[j]}. ${esc(option)}
-                          </span>
-                        </label>
-                      `).join("")}
-                    </div>
-
-                    <div
-                      class="subject-hub-question-feedback"
-                      id="shf${i}"
-                    ></div>
-                  </div>
-                `).join("")}
-              </div>
-
-              <button
-                type="button"
-                class="btn btn-primary"
-                id="subjectHubCheckLesson"
-              >
-                Check my answers
-              </button>
-
-              <div
-                id="subjectHubLessonScore"
-                aria-live="polite"
-              ></div>
-
-            </section>
-          `
-          : `
-            <p class="muted">
-              This lesson does not yet include a
-              lesson-check question set.
-            </p>
-          `
-        }
-
-      </article>
-    `;
-
-    const check = reader.querySelector(
-      "#subjectHubCheckLesson"
-    );
-
-    if (check) {
-      check.addEventListener("click", () => {
-        checkLesson(lesson, reader);
-      });
-    }
+  .subject-hub-title {
+    padding: 16px;
+    margin-bottom: 14px;
   }
 
-  // --------------------------------------------------
-  // LESSON CHECKS
-  // --------------------------------------------------
-
-  function checkLesson(lesson, reader) {
-    const questions = lesson.questions || [];
-
-    let score = 0;
-    let complete = 0;
-
-    questions.forEach((question, index) => {
-      const selected = reader.querySelector(
-        `input[name="shq${index}"]:checked`
-      );
-
-      const feedback = reader.querySelector(
-        "#shf" + index
-      );
-
-      if (!selected) {
-        feedback.innerHTML =
-          '<p class="muted">Not answered yet.</p>';
-        return;
-      }
-
-      complete++;
-
-      const answer = Number(selected.value);
-      const correct = answer === question.a;
-
-      if (correct) score++;
-
-      feedback.innerHTML = `
-        <div class="subject-hub-feedback ${correct ? "good" : "bad"}">
-
-          <b>${correct ? "Correct!" : "Not quite."}</b>
-
-          <p>${esc(question.why || "")}</p>
-
-          <b>Option review</b>
-
-          <ul>
-            ${(question.wrong || [])
-              .map((reason, index) => `
-                <li>
-                  <b>${"ABCD"[index]}.</b>
-                  ${esc(reason)}
-                </li>
-              `).join("")}
-          </ul>
-
-        </div>
-      `;
-    });
-
-    if (complete !== questions.length) {
-      reader.querySelector(
-        "#subjectHubLessonScore"
-      ).innerHTML = `
-        <p class="muted">
-          Please answer every question before checking your score.
-        </p>
-      `;
-
-      return;
-    }
-
-    const pct = Math.round(
-      score / questions.length * 100
-    );
-
-    lessonAttempts[lesson.id] ??= {
-      attempts: 0,
-      history: []
-    };
-
-    lessonAttempts[lesson.id].attempts++;
-
-    lessonAttempts[lesson.id].history.push({
-      date: new Date().toISOString(),
-      score,
-      total: questions.length,
-      pct
-    });
-
-    try {
-      localStorage.setItem(
-        storageKey,
-        JSON.stringify(lessonAttempts)
-      );
-    } catch (_) {}
-
-    reader.querySelector(
-      "#subjectHubLessonScore"
-    ).innerHTML = `
-      <div class="subject-hub-result">
-
-        <b>
-          Score: ${score}/${questions.length} (${pct}%)
-        </b>
-
-        <p>
-          ${
-            pct >= 80
-              ? "Good work! Review the rationales and try again later to strengthen recall."
-              : "Review the explanations, then retry. There is no retry limit."
-          }
-        </p>
-
-        <p class="muted">
-          Attempts recorded:
-          ${lessonAttempts[lesson.id].attempts}
-        </p>
-
-        <button
-          type="button"
-          class="btn btn-primary"
-          id="subjectHubRetryLesson"
-        >
-          Try again
-        </button>
-
-      </div>
-    `;
-
-    reader.querySelector(
-      "#subjectHubRetryLesson"
-    ).addEventListener("click", () => {
-      renderLesson(
-        lesson,
-        reader.closest("#subjectHubWorkspace")
-      );
-    });
+  .subject-hub-tools {
+    gap: 9px;
+    margin: 14px 0;
   }
 
-  function formatText(value) {
-    return esc(value).replace(
-      /\*\*(.*?)\*\*/g,
-      "<strong>$1</strong>"
-    );
+  .subject-hub-tool {
+    min-height: 82px;
+    padding: 13px;
   }
 
-  // --------------------------------------------------
-  // NAVIGATION
-  // --------------------------------------------------
-
-  function navigateToSubjects() {
-    document.querySelectorAll(".page").forEach(item => {
-      item.classList.toggle(
-        "active",
-        item.id === "page-subjects"
-      );
-    });
-
-    document.querySelectorAll(".nav-link").forEach(item => {
-      item.classList.toggle(
-        "active",
-        item.dataset.page === "subjects"
-      );
-    });
-
-    document.getElementById("sidebar")
-      ?.classList.remove("show");
-
-    if (location.hash !== "#subjects") {
-      history.replaceState(null, "", "#subjects");
-    }
-
-    showSubjects();
-
-    document.getElementById("main")?.focus();
+  .subject-hub-workspace {
+    padding: 15px;
   }
 
-  link.addEventListener("click", event => {
-    event.preventDefault();
-    navigateToSubjects();
-  });
-
-  window.addEventListener("hashchange", () => {
-    if (location.hash === "#subjects") {
-      navigateToSubjects();
-    }
-  });
-
-  showSubjects();
-
-  if (location.hash === "#subjects") {
-    navigateToSubjects();
+  .subject-hub-workspace h3 {
+    font-size: 18px;
   }
 
-})();
+  .subject-hub-topic-list {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .subject-hub-topic {
+    min-height: 85px;
+    padding: 15px;
+  }
+
+  .subject-hub-topic-info b {
+    font-size: 13px;
+  }
+
+  .subject-hub-lesson-list {
+    grid-template-columns: 1fr;
+    gap: 11px;
+    margin-top: 15px;
+  }
+
+  .subject-hub-lesson-card {
+    min-height: 96px;
+    padding: 15px 15px 14px 58px;
+  }
+
+  .subject-hub-lesson-card::before {
+    top: 15px;
+    left: 14px;
+  }
+
+  .subject-hub-lesson-card b {
+    font-size: 14px;
+  }
+
+  .subject-hub-lesson {
+    padding-top: 18px;
+  }
+
+  .subject-hub-lesson > h2 {
+    font-size: 23px;
+  }
+
+  .subject-hub-lesson-section {
+    padding: 15px;
+    margin: 17px 0;
+  }
+
+  .subject-hub-lesson-check {
+    padding: 14px;
+  }
+
+  .subject-hub-question {
+    padding: 13px;
+  }
+}
+
+@media (max-width: 420px) {
+
+  .subject-hub-group-head h2 {
+    font-size: 18px;
+  }
+
+  .subject-hub-group-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .subject-hub-card-top b {
+    font-size: 14px;
+  }
+
+  .subject-hub-tools {
+    grid-template-columns: 1fr;
+  }
+
+  .subject-hub-tool {
+    min-height: 72px;
+  }
+
+  .subject-hub-lesson-card {
+    padding-right: 13px;
+  }
+
+  .subject-hub-lesson-card b {
+    font-size: 13px;
+  }
+
+  .subject-hub-lesson p,
+  .subject-hub-lesson li {
+    font-size: 13px;
+  }
+}
